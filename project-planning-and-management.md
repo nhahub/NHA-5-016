@@ -5,7 +5,7 @@
 | Project details | Information |
 |:--|:--|
 | Domain | Data Engineering / Geospatial Analytics and Data products |
-| Team members | Asmaa Bahaa  ·  Doha Yehia  ·  Hagar Arafa  ·  Nourhan Fathy  ·  Shahd Abdelnasser |
+| Team members | Asmaa Bahaa  ·  Doha Yehia  ·  Hagar Arafa  ·  Nourhan Fathy  ·  Shahd Abd Elnasser |
 | Group number | ALX5_AIS5_G1 |
 
 ## Project Proposal
