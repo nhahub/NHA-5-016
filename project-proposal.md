@@ -66,7 +66,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Doha Yehia:** Prepare the sequence diagram and test the NDWI calculation using a sample satellite image.
 - **Hagar Arafa:** Design the ER diagram, database schema, data flow diagram, and activity diagram.
 - **Nourhan Fathy:** Prepare the use case diagram, user stories, dashboard wireframes, and UI guidelines.
-- **Shahd Abdelnasser:** Prepare the deployment and component diagrams and configure Docker Compose with PostGIS.
+- **Shahd Abd Elnasser:** Prepare the deployment and component diagrams and configure Docker Compose with PostGIS.
 - **All team members:** Set up the GitHub repository, organize project tasks, and agree on the initial system structure.
 
 **Deliverables:**
@@ -85,7 +85,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Doha Yehia:** Implement shoreline extraction for one selected sector and one year.
 - **Hagar Arafa:** Create the PostGIS tables and load the first extracted shoreline.
 - **Nourhan Fathy:** Develop the initial dashboard map and year selector using sample data.
-- **Shahd Abdelnasser:** Build the Flask API structure and implement the first endpoint using sample data.
+- **Shahd Abd Elnasser:** Build the Flask API structure and implement the first endpoint using sample data.
 - **All team members:** Test the initial workflow and ensure that the main components can work together.
 
 **Deliverables:**
@@ -104,7 +104,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Doha Yehia:** Apply NDWI and extract shoreline vectors for all selected years and sectors.
 - **Hagar Arafa:** Load the extracted shoreline data into PostGIS and develop risk classification and confidence-score queries.
 - **Nourhan Fathy:** Connect the dashboard to the database and display shoreline layers and KPI information.
-- **Shahd Abdelnasser:** Connect the coordinate-based risk endpoint to the database and implement unit tests.
+- **Shahd Abd Elnasser:** Connect the coordinate-based risk endpoint to the database and implement unit tests.
 - **All team members:** Integrate the processing, database, API, and dashboard components and resolve initial integration issues.
 
 **Deliverables:**
@@ -123,7 +123,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Doha Yehia:** Validate extracted shorelines against the base map and adjust the NDWI/shoreline extraction process where necessary.
 - **Hagar Arafa:** Complete the database structure, risk classification queries, and final data validation.
 - **Nourhan Fathy:** Complete dashboard features, including risk markers and GeoJSON export, and prepare the user manual.
-- **Shahd Abdelnasser:** Complete the erosion-by-sector API endpoint, integration tests, deployment documentation, and GitHub release.
+- **Shahd Abd Elnasser:** Complete the erosion-by-sector API endpoint, integration tests, deployment documentation, and GitHub release.
 - **All team members:** Complete system integration, final testing, documentation, and presentation preparation. Freeze the code by 30 November and prepare for the final presentation on 4 December.
 
 **Deliverables:**
