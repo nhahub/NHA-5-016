@@ -54,7 +54,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 
 4. **Nourhan Fathy:** Streamlit/Folium dashboard development, including map layers, year selection, risk markers, KPI cards, and GeoJSON export.
 
-5. **Shahd Abdelnasser:** Flask REST API development, Docker Compose setup, and automated testing.
+5. **Shahd Abd Elnasser:** Flask REST API development, Docker Compose setup, and automated testing.
 
 ---
 
