@@ -1,6 +1,6 @@
 # Dashboard and Visualization
 
-**Owner:** Nourhan Fathy
+**Owner:** Nourhan Mohamed
 
 ## Purpose
 This stage focuses on presenting the project's shoreline monitoring results through an interactive dashboard and geospatial visualizations.
