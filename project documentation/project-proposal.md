@@ -52,7 +52,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 
 3. **Hagar Arafa:** PostgreSQL/PostGIS database design, shoreline data loading, and risk classification and confidence-score queries.
 
-4. **Nourhan Fathy:** Streamlit/Folium dashboard development, including map layers, year selection, risk markers, KPI cards, and GeoJSON export.
+4. **Nourhan Mohamed:** Streamlit/Folium dashboard development, including map layers, year selection, risk markers, KPI cards, and GeoJSON export.
 
 5. **Shahd Abd Elnasser:** Flask REST API development, Docker Compose setup, and automated testing.
 
@@ -65,7 +65,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Asmaa Bahaa:** Prepare the class and state diagrams, organize the project plan and Gantt chart, and download an initial Sentinel-2 scene.
 - **Doha Yehia:** Prepare the sequence diagram and test the NDWI calculation using a sample satellite image.
 - **Hagar Arafa:** Design the ER diagram, database schema, data flow diagram, and activity diagram.
-- **Nourhan Fathy:** Prepare the use case diagram, user stories, dashboard wireframes, and UI guidelines.
+- **Nourhan Mohamed:** Prepare the use case diagram, user stories, dashboard wireframes, and UI guidelines.
 - **Shahd Abd Elnasser:** Prepare the deployment and component diagrams and configure Docker Compose with PostGIS.
 - **All team members:** Set up the GitHub repository, organize project tasks, and agree on the initial system structure.
 
@@ -84,7 +84,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Asmaa Bahaa:** Develop the Sentinel-2 ingestion script for the three sectors, including cloud filtering.
 - **Doha Yehia:** Implement shoreline extraction for one selected sector and one year.
 - **Hagar Arafa:** Create the PostGIS tables and load the first extracted shoreline.
-- **Nourhan Fathy:** Develop the initial dashboard map and year selector using sample data.
+- **Nourhan Mohamed:** Develop the initial dashboard map and year selector using sample data.
 - **Shahd Abd Elnasser:** Build the Flask API structure and implement the first endpoint using sample data.
 - **All team members:** Test the initial workflow and ensure that the main components can work together.
 
@@ -103,7 +103,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Asmaa Bahaa:** Download one suitable Sentinel-2 scene per year from 2018 to 2026 for the three sectors and begin calculating shoreline displacement and erosion rates.
 - **Doha Yehia:** Apply NDWI and extract shoreline vectors for all selected years and sectors.
 - **Hagar Arafa:** Load the extracted shoreline data into PostGIS and develop risk classification and confidence-score queries.
-- **Nourhan Fathy:** Connect the dashboard to the database and display shoreline layers and KPI information.
+- **Nourhan Mohamed:** Connect the dashboard to the database and display shoreline layers and KPI information.
 - **Shahd Abd Elnasser:** Connect the coordinate-based risk endpoint to the database and implement unit tests.
 - **All team members:** Integrate the processing, database, API, and dashboard components and resolve initial integration issues.
 
@@ -122,7 +122,7 @@ The dashboard will include a year selector, map layers, risk markers, KPI cards,
 - **Asmaa Bahaa:** Complete shoreline displacement and annual erosion-rate calculations and save the results in the database.
 - **Doha Yehia:** Validate extracted shorelines against the base map and adjust the NDWI/shoreline extraction process where necessary.
 - **Hagar Arafa:** Complete the database structure, risk classification queries, and final data validation.
-- **Nourhan Fathy:** Complete dashboard features, including risk markers and GeoJSON export, and prepare the user manual.
+- **Nourhan Mohamed:** Complete dashboard features, including risk markers and GeoJSON export, and prepare the user manual.
 - **Shahd Abd Elnasser:** Complete the erosion-by-sector API endpoint, integration tests, deployment documentation, and GitHub release.
 - **All team members:** Complete system integration, final testing, documentation, and presentation preparation. Freeze the code by 30 November and prepare for the final presentation on 4 December.
 
