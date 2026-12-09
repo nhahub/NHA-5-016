@@ -146,7 +146,7 @@ The API contract pairs these inputs with structured JSON responses and clear err
 | **Asmaa Bahaa** | Sentinel-2 data discovery/extraction and ingestion; scene filtering and download logging |
 | **Doha Yehia** | NDWI and water/land masks; shoreline vector extraction; shoreline change comparison and annual erosion-rate estimation |
 | **Hagar Arafa** | PostgreSQL/PostGIS schema, shoreline loading, risk classes, and confidence queries |
-| **Nourhan Fathy** | Streamlit/Folium dashboard, map layers, year selection, KPIs, and GeoJSON export |
+| **Nourhan Mohamed** | Streamlit/Folium dashboard, map layers, year selection, KPIs, and GeoJSON export |
 | **Shahd Abdelnasser** | Flask API, Docker Compose, automated tests, and deployment documentation |
 
 This ownership updates the project plan: shoreline change and annual erosion rates move from Asmaa to Doha; Asmaa's work includes data extraction in addition to ingestion.
