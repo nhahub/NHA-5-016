@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 370" role="img" aria-label="Shoreline Analytics banner">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04161E"/><stop offset=".55" stop-color="#0A3B47"/><stop offset="1" stop-color="#127A86"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B878"/><stop offset="1" stop-color="#B98443"/></linearGradient>
+</defs>
+<rect width="1280" height="370" rx="22" fill="url(#bg)"/>
+<g transform="translate(0,45)"><path d="M0 250 C160 215 300 275 470 238 S790 190 960 215 S1180 205 1280 170 V330 H0Z" fill="url(#sand)" opacity=".95"/>
+<path d="M0 250 C160 215 300 275 470 238 S790 190 960 215 S1180 205 1280 170" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".85" stroke-linecap="round"/>
+<path d="M0 232 C160 197 300 257 470 220 S790 172 960 197 S1180 187 1280 152" fill="none" stroke="#9EF0F0" stroke-width="2" stroke-dasharray="3 9" opacity=".7"/>
+<path d="M0 214 C160 179 300 239 470 202 S790 154 960 179 S1180 169 1280 134" fill="none" stroke="#F7B267" stroke-width="2" stroke-dasharray="10 8" opacity=".75"/>
+<g stroke="#F7B267" stroke-width="1.6" opacity=".55"><path d="M120 247V205M220 258V218M330 262V222M440 247V206M560 232V190M680 218V176M800 205V163M920 210V168M1040 212V170M1150 195V153"/></g></g>
+<text x="64" y="104" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#9EF0F0">DEPI · DATA ENGINEERING · ALX5_AIS5_G1</text>
+<text x="62" y="170" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="#FFFFFF">Shoreline Analytics</text>
+<text x="64" y="212" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#DFF1F2">Satellite-based coastal erosion and risk mapping in Alexandria</text>
+<g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#04161E"><rect x="64" y="240" rx="15" width="150" height="30" fill="#9EF0F0"/><text x="139" y="261" text-anchor="middle">Sentinel-2 · 10 m</text><rect x="226" y="240" rx="15" width="140" height="30" fill="#F7B267"/><text x="296" y="261" text-anchor="middle">2018 → 2026</text><rect x="378" y="240" rx="15" width="170" height="30" fill="#FFFFFF"/><text x="463" y="261" text-anchor="middle">PostGIS · API · Map</text></g>
+</svg>
