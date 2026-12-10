@@ -10,7 +10,7 @@ The outputs cover five selected years: **2018, 2020, 2022, 2024, and 2026**.
 
 The Normalized Difference Water Index (NDWI) is calculated using Sentinel-2 Green (B03) and Near-Infrared (B08) bands.
 
-Formula:
+**Formula:**
 
 \[
 NDWI = \frac{Green - NIR}{Green + NIR}
@@ -27,6 +27,8 @@ NDWI helps distinguish water surfaces from land based on their spectral characte
 | 2022 | `ndwi_2022.tif` |
 | 2024 | `ndwi_2024.tif` |
 | 2026 | `ndwi_2026.tif` |
+
+**Storage Location:** [Access NDWI Rasters](https://drive.google.com/drive/folders/1svZDvh5AJgvnWA__30KFC2wo7l_dpOma?usp=sharing)
 
 ## 2. Water Mask Outputs
 
@@ -49,6 +51,8 @@ The NDWI rasters are converted into binary water masks using a threshold of **0.
 | 2022 | `water_mask_2022.tif` |
 | 2024 | `water_mask_2024.tif` |
 | 2026 | `water_mask_2026.tif` |
+
+**Storage Location:** [Access Water Mask Rasters](https://drive.google.com/drive/folders/1EGEwZgrnRc6_qXb_8u5oXivSsg8Sm0yH?usp=sharing)
 
 ## 3. Raster Specifications
 
@@ -80,9 +84,7 @@ The detailed report is generated as:
 
 Due to the large size of GeoTIFF raster files, the original and processed raster datasets are maintained in Google Drive.
 
-**Google Drive Storage:**
-
-[Access the project raster data](https://drive.google.com/drive/folders/1UQKcyfJe8R2YeF907vMNBKznWVL9tH_i?usp=sharing)
+**Complete Project Raster Data:** [Access Google Drive Storage](https://drive.google.com/drive/folders/1UQKcyfJe8R2YeF907vMNBKznWVL9tH_i?usp=sharing)
 
 ## 6. Next Stage
 
