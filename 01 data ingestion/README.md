@@ -28,6 +28,6 @@ The original satellite raster files (`.tif`) are stored externally on Google Dri
 - Green Band (B03): 2018, 2020, 2022, 2024, 2026.
 - Near-Infrared Band (B08): 2018, 2020, 2022, 2024, 2026.
 
-[**Storage location**]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1UQKcyfJe8R2YeF907vMNBKznWVL9tH_i?usp=sharing))
+[**Storage location**]([https://drive.google.com/drive/folders/1UQKcyfJe8R2YeF907vMNBKznWVL9tH_i?usp=sharing])
 
 **Note:** The GitHub repository contains the data ingestion scripts, processing workflows, and relevant documentation. The original raster datasets are maintained in Google Drive and can be accessed through the link above.
