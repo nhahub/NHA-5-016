@@ -1,0 +1,13 @@
+transect_id,sector,component_-50m,size_-50m,touches_edge_-50m,component_-30m,size_-30m,touches_edge_-30m,component_-10m,size_-10m,touches_edge_-10m,component_0m,size_0m,touches_edge_0m,component_10m,size_10m,touches_edge_10m,component_30m,size_30m,touches_edge_30m,component_50m,size_50m,touches_edge_50m
+T0028,Corniche Infill,,0,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0029,Corniche Infill,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False
+T0066,Corniche Infill,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False
+T0070,Corniche Infill,,0,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0073,Corniche Infill,,0,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0077,Corniche Infill,21048.0,150,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0078,Montaza Bay,21048.0,150,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0082,Montaza Bay,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0085,Montaza Bay,,0,False,,0,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0093,Montaza Bay,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False,,0,False
+T0099,Montaza Bay,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
+T0154,Montaza Bay,,0,False,,0,False,,0,False,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True,1.0,24592485,True
