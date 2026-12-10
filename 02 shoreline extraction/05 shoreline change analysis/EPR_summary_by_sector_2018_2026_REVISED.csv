@@ -1,0 +1,4 @@
+sector,transect_count,mean_EPR,median_EPR,min_EPR,max_EPR,Accretion,Stable,Erosion
+Corniche Infill,46,0.4193,0.2771,-1.7067,2.5,26,11,9
+Eastern Harbour,27,0.026,0.0,-2.5,1.4778,11,7,9
+Montaza Bay,69,1.624,1.1181,-1.353,11.25,55,8,6

@@ -1,0 +1,5 @@
+sector,transect_count,mean_rate_m_per_year,median_rate_m_per_year,Accretion,Stable,Erosion
+Corniche Infill,46,0.41930106730728195,0.27714297425796985,26,11,9
+Eastern Harbour,25,-0.03295357657368612,0.0,9,7,9
+Montaza Bay,67,1.6793320090237913,1.25,54,8,5
+ALL,138,0.9491250310607742,0.8578908688106459,89,26,23
