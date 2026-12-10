@@ -1,0 +1,21 @@
+[
+  "tests/test_api.py::test_erosion_all_sectors",
+  "tests/test_api.py::test_erosion_one_sector_ignores_capital_letters",
+  "tests/test_api.py::test_erosion_unknown_sector",
+  "tests/test_api.py::test_erosion_when_database_is_down",
+  "tests/test_api.py::test_health",
+  "tests/test_api.py::test_risk_coordinates_out_of_range",
+  "tests/test_api.py::test_risk_far_from_coast",
+  "tests/test_api.py::test_risk_missing_parameters",
+  "tests/test_api.py::test_risk_not_a_number",
+  "tests/test_api.py::test_risk_not_finite_number",
+  "tests/test_api.py::test_risk_picks_the_nearest_transect",
+  "tests/test_api.py::test_risk_valid_request",
+  "tests/test_api.py::test_risk_when_database_is_down",
+  "tests/test_integration.py::test_erosion_has_three_sectors",
+  "tests/test_integration.py::test_erosion_one_sector",
+  "tests/test_integration.py::test_erosion_totals_match_the_database",
+  "tests/test_integration.py::test_risk_at_a_known_point",
+  "tests/test_integration.py::test_risk_far_from_coast",
+  "tests/test_integration.py::test_risk_matches_the_database"
+]
